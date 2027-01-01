@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Resume</title>
+  <title>Hyun Kim | Localization Specialist &amp; Technical Writer</title>
   <link rel="icon" type="image/png" href="./favicon.png" />
-  <meta name="description" content="19년 경력 프로젝트 매니저 겸 현지화 전문가! CMS, 기술 문서, 다국어 현지화 프로젝트 전문가!" />
+  <meta name="description" content="Hyun Kim — localization specialist, technical writer, and XML documentation consultant with 17 years of experience." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -428,6 +428,45 @@
         flex-direction: column;
       }
     }
+
+    /* Section navigation and additional resume content */
+    .hero-sub { margin-bottom: 1.5rem; }
+    .hero-tagline { font-size: clamp(1.1rem, 2.5vw, 1.5rem); line-height: 1.5; margin-bottom: 1.5rem; max-width: 800px; }
+    .section-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: -2rem 0 3.5rem; }
+    .section-nav a { color: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: .4rem .75rem; font-size: .85rem; text-decoration: none; }
+    .section-nav a:hover, .section-nav a:focus-visible { color: var(--accent); border-color: var(--accent-dim); }
+    section { scroll-margin-top: 1rem; }
+    .inline-link { color: inherit; text-underline-offset: .25em; text-decoration-color: var(--accent-faint); }
+    .inline-link:hover, .inline-link:focus-visible { text-decoration-color: currentColor; }
+    .exp-header .exp-title { flex: 1; min-width: 0; }
+    .exp-period { white-space: normal; }
+    .exp-desc+.exp-desc { margin-top: .6rem; }
+    .project-entries { display: grid; gap: 1rem; margin-top: 1.15rem; }
+    .project-entry { padding-top: .8rem; border-top: 1px solid var(--border); }
+    .project-entry strong { font-size: .94rem; font-weight: 600; }
+    .project-entry p { font-size: .9rem; color: var(--muted); margin-top: .25rem; line-height: 1.7; }
+    .tool-group + .tool-group { margin-top: 1.5rem; }
+    .tool-group .exp-title { margin-bottom: .7rem; }
+    .cert-list { display: grid; gap: .65rem; font-size: .95rem; color: var(--muted); }
+    .cert-link { font-size: .9rem; margin-top: 1.1rem; }
+    @media (max-width: 600px) {
+      .exp-card { padding: 1.15rem; }
+      .section-label { font-size: .9rem; line-height: 1.45; letter-spacing: .13em; }
+      .exp-header { gap: .45rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .animate { animation: none; }
+      *, *::before, *::after { transition: none !important; }
+    }
+    @media print {
+      :root { --bg: #fff; --surface: #fff; --surface-2: #fafafa; --border: #ccc; --accent: #111; --accent-dim: #333; --accent-faint: #bbb; --text: #111; --muted: #444; --tag-bg: #f5f5f5; }
+      .page { max-width: none; padding: 0; }
+      .section-nav { display: none; }
+      .animate { animation: none; }
+      .exp-card { break-inside: avoid; box-shadow: none; }
+      .footer-updated { color: #444; }
+    }
   </style>
 </head>
 
@@ -436,21 +475,16 @@
 
   <div class="page">
 
-    <!-- ── Hero ─────────────────────────────────────────────── -->
     <header class="hero">
 
-      <h1 class="animate d2">Enterprise Content Strategist</h1>
-      <h1 class="animate d2">XML Information Architect</h1>
-      <h1 class="animate d2">Localization Specialist</h1>
-      <br />
-      <h1 class="animate d2">Kim, Hyun 김현</h1>
-      <br />
-      <h2 class="animate d2">Precision-driven translation, localization, and technical documentation with reliable turnaround</h2>
+      <h1 class="animate d2">Hyun Kim 김현</h1>
+      <p class="hero-sub animate d2">Localization Specialist &amp; Technical Writer</p>
+      <h2 class="hero-tagline animate d2">Precision-driven translation, localization, and technical documentation with reliable turnaround</h2>
       <div class="hero-divider animate d3"></div>
 
       <p class="hero-bio animate d3">Senior translator, localization specialist, and technical writer with a 17-year track record of translating, editing, and proofreading specialized content across major industries for public- and private-sector clients</p>
       <p class="hero-bio animate d3">Rigorous Linguistic Quality Assurance (LQA) standards across high-volume localization programs under tight release schedules</p>
-      <p class="hero-bio animate d3">•	Enterprise localization and XML documentation consulting, specializing in structured authoring, CMS workflow design, and process optimization</p>
+      <p class="hero-bio animate d3">Enterprise localization and XML documentation consulting, specializing in structured authoring, CMS workflow design, and process optimization</p>
       <!-- Contact chips -->
       <div class="contact-strip animate d4">
         <span class="contact-chip">
@@ -458,7 +492,7 @@
             <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" />
             <circle cx="12" cy="10" r="3" />
           </svg>
-          Seoul, South Korea
+          Gwangmyeong-si, Gyeonggi-do, South Korea
         </span>
         <span>
           <a href="https://www.linkedin.com/in/kimhyun-korea/" target="_blank" rel="noopener noreferrer"
@@ -488,182 +522,52 @@
         </span>
       </div>
     </header>
+<nav class="section-nav" aria-label="Resume sections"><a href="#experience">Career</a><a href="#projects">Projects</a><a href="#localization">Localization &amp; Writing</a><a href="#teaching">Teaching</a><a href="#capabilities">Skills</a><a href="#specialization">Specialization</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#tools">Tools</a><a href="#languages">Languages</a></nav>
 
-    <!-- ── Experience ─────────────────────────────────────────── -->
-    <section class="animate d4" id="experience">
-      <h2 class="section-label">Experience</h2>
+<section class="animate d4" id="experience"><h2 class="section-label">Career History</h2><div class="exp-list"><article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="http://www.textree.co.kr" target="_blank" rel="noopener noreferrer">TEXTree</a></h3><span class="exp-period">Feb 2020 – Jan 2026</span></div><p class="exp-desc">Seoul, South Korea</p><div class="exp-desc"><ul><li>Senior Project Manager</li><li>Team Manager</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="http://www.flitto.com" target="_blank" rel="noopener noreferrer">FLITTO</a></h3><span class="exp-period">Dec 2018 – Dec 2019</span></div><p class="exp-desc">Seoul, South Korea</p><div class="exp-desc"><ul><li>Business Development Manager</li><li>Localization Project Manager</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="http://www.astkorea.net" target="_blank" rel="noopener noreferrer">AST Korea</a></h3><span class="exp-period">Mar 2017 – Nov 2018</span></div><p class="exp-desc">Suwon-si, Gyeonggi-do, South Korea</p><div class="exp-desc"><ul><li>Business Development Manager</li><li>Project Manager</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="http://www.alphacrc.com" target="_blank" rel="noopener noreferrer">ALPHA CRC Korea</a></h3><span class="exp-period">Apr 2014 – Feb 2017</span></div><p class="exp-desc">Seoul, South Korea</p><div class="exp-desc"><ul><li>Senior Korean Translator and Linguist</li><li>Localization Specialist</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="http://www.latisglobal.com" target="_blank" rel="noopener noreferrer">Latis Global Communications</a></h3><span class="exp-period">Jun 2009 – Mar 2014</span></div><p class="exp-desc">Seoul, South Korea</p><div class="exp-desc"><ul><li>Technical and Business Writer, Documentation Consultant</li><li>Software Marketing and Sales Manager</li><li>Consultant for Documentation and Localization Services and Solutions</li></ul></div></article></div></section>
 
-      <div class="exp-list">
+<section class="animate d5" id="projects"><h2 class="section-label">Project Highlights — XML Information Systems &amp; Localization</h2><div class="exp-list"><article class="exp-card"><div class="exp-header"><h3 class="exp-title">Hyundai Motor Company</h3><span class="exp-period">Jan 2023 – Dec 2025</span></div><p class="exp-desc">XML-Based CMS Development for Technical Information Distribution</p><div class="exp-desc"><ul><li>Designed UX/UI wireframes and functional specifications for a technical information distribution portal</li><li>Architected end-to-end CMS workflows to streamline portal content review, approval, and distribution</li><li>Defined XML-based document management processes and governance standards across the CMS platform</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">Hyundai Motor Company</h3><span class="exp-period">Aug 2021 – Jun 2022</span></div><p class="exp-desc">XML-Based CMS Development for Owner’s Manual Authoring</p><div class="exp-desc"><ul><li>Migrated legacy Adobe InDesign owner’s manuals into structured XML content sets</li><li>Developed modular XML templates tailored for automotive owner’s manual authoring</li><li>Designed XML-based authoring workflows and operational processes for the new CMS environment</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">DB HiTek</h3><span class="exp-period">Jun 2021 – Apr 2022</span></div><p class="exp-desc">XML- and Microsoft Word-Based Document Management System Development</p><div class="exp-desc"><ul><li>Designed standardized Microsoft Word templates to support structured semiconductor technical documentation</li><li>Produced UX/UI wireframes and functional specifications for the document management system</li><li>Managed end-to-end development of server and client components for a hybrid XML and Microsoft Word CMS</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">Hyundai Doosan Infracore</h3><span class="exp-period">Jun 2020 – May 2021</span></div><p class="exp-desc">XML-Based CMS Development for Operation and Shop Manuals</p><div class="exp-desc"><ul><li>Converted Adobe InDesign operation and shop manuals into structured XML repositories for CMS onboarding</li><li>Built reusable XML templates for heavy-equipment operation and maintenance documentation</li><li>Established XML authoring guidelines and CMS business workflows to standardize manual production</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">Hyundai Doosan Infracore</h3><span class="exp-period">Jun 2020 – Feb 2021</span></div><p class="exp-desc">XML Migration of Operation and Shop Manuals</p><div class="exp-desc"><ul><li>Migrated legacy unstructured operation and shop manuals into standardized XML file sets</li><li>Structured reusable document templates aligned with XML schema requirements</li><li>Defined XML migration and authoring standards to ensure structural consistency across manual sets</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">CJ ENM</h3><span class="exp-period">Dec 2018 – Dec 2019</span></div><p class="exp-desc">Video Subtitle Localization Project Management</p><div class="exp-desc"><ul><li>Directed end-to-end subtitle localization for 40,000 minutes of YouTube video content from Korean into five languages (English, Spanish, Indonesian, Thai, and Japanese)</li><li>Managed multilingual localization schedules and delivery for 1,500 minutes of full-length drama episodes (Korean to English and Japanese)</li><li>Coordinated full-channel Korean-to-multilingual subtitle localization across five target languages (English, Japanese, Chinese, Vietnamese, and Indonesian), delivering 1,000 minutes of localized video</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">LG CNS</h3><span class="exp-period">Jul 2011 – Dec 2013</span></div><p class="exp-desc">Embedded Smartphone Manual Development Using XML-Based Single Sourcing</p><div class="exp-desc"><ul><li>Implemented an XML-based single-sourcing pipeline converting unstructured Adobe InDesign content to XML, XML to HTML, and HTML to embedded Android smartphone manual apps</li><li>Designed structured XML document templates for smartphone user manuals</li><li>Defined XML-based technical documentation authoring processes to support single-source publishing</li><li>Authored technical user documentation optimized for embedded mobile delivery</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">Samsung Fire &amp; Marine Insurance</h3><span class="exp-period">Sep 2011 – Jan 2012</span></div><p class="exp-desc">Content Reuse and Automated Publishing System for Legal Documents</p><div class="exp-desc"><ul><li>Migrated unstructured insurance legal documents into modular XML file sets to enable systematic content reuse</li><li>Designed structured XML templates supporting automated publishing of policy terms and legal documentation</li><li>Defined XML-based authoring and update workflows to improve accuracy and turnaround time for legal publications</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title">Samsung Electronics</h3><span class="exp-period">Apr 2010 – Dec 2010</span></div><p class="exp-desc">CMS Infrastructure and XML-Based Authoring System for Printing Device Service Manuals</p><div class="exp-desc"><ul><li>Transformed unstructured legacy service manuals into structured XML content sets as part of a new CMS infrastructure</li><li>Created structured XML document templates tailored to computer hardware service manuals</li><li>Established XML-based technical documentation authoring processes for the new service manual authoring system</li></ul></div></article></div></section>
 
-        <div class="exp-card">
-          <div class="exp-header">
-            <span class="exp-title">Senior Project Manager</span>
-            <span class="exp-period">FEB 2020 — JAN 2026</span>
-          </div>
+<section class="animate d5" id="localization"><h2 class="section-label">Translation, Localization &amp; Technical Writing</h2><div class="exp-list"><article class="exp-card"><h3 class="exp-title">Journalism Translation (English–Korean)</h3><div class="project-entries"><div class="project-entry"><strong>Forbes Korea</strong><p>Monthly business magazine published by Korea JoongAng Daily (Sep 2007 – Dec 2010)</p></div></div></article>
+<article class="exp-card"><h3 class="exp-title">General &amp; Technical Translation (English–Korean)</h3><div class="project-entries"><div class="project-entry"><strong>Autodesk</strong><p>Website and marketing content, marketing videos, and presentation materials for AutoCAD, Civil 3D, Revit, BIM, Infrastructure Design Suite, and InfraWorks</p></div><div class="project-entry"><strong>Adobe</strong><p>Online help, software user interfaces, release notes, and website and marketing content for Photoshop, Presenter, Captivate, Lightroom, Acrobat Reader, Premiere, and Creative Cloud</p></div><div class="project-entry"><strong>VMware</strong><p>Online help, release notes, and technical content for desktop, server, and application virtualization and public and hybrid cloud solutions</p></div><div class="project-entry"><strong>McAfee</strong><p>Online help, release notes, software user interfaces, and website content for consumer, enterprise, and small business products, solutions, and services</p></div><div class="project-entry"><strong>BMC</strong><p>Software user interfaces, online help, and website content for IT infrastructure management solutions</p></div><div class="project-entry"><strong>BlackBerry</strong><p>Software user interfaces, release notes, online help, and user guides for BlackBerry OS and BlackBerry apps, including BB Lite and BB Blend; BlackBerry Passport smartphone user manual; developer manuals and guides</p></div><div class="project-entry"><strong>Markem-Imaje</strong><p>Marketing documentation, technical documentation, and software content</p></div><div class="project-entry"><strong>HP</strong><p>Website and marketing content for printer products</p></div><div class="project-entry"><strong>Avid</strong><p>Website and marketing content for audio and video equipment, hardware, and multimedia and broadcasting solutions</p></div><div class="project-entry"><strong>Hoogendoorn</strong><p>User guide and software user interface for the iSii process computer used in plant growth management (150,000 words)</p></div><div class="project-entry"><strong>Siemens</strong><p>Marketing brochures for manufacturing and building automation solutions</p></div><div class="project-entry"><strong>Siemens A&amp;D</strong><p>Training guide for the STEP 7 automation programming tool</p></div><div class="project-entry"><strong>Siemens Building Technology</strong><p>Technical documentation for laboratory automation control systems and HVAC systems (air conditioning and fume hoods)</p></div><div class="project-entry"><strong>PILZ Korea</strong><p>Website content and safety-related software and solutions</p></div><div class="project-entry"><strong>Symantec Korea</strong><p>Website content and document archiving and backup solutions</p></div><div class="project-entry"><strong>Airpush.com</strong><p>Website content and an Android-based advertising network solution</p></div><div class="project-entry"><strong>GE Energy</strong><p>Safety-related internal documents</p></div><div class="project-entry"><strong>Silhouette Studio</strong><p>User interface for graphics software</p></div><div class="project-entry"><strong>Volkswagen Korea</strong><p>Vehicle repair and maintenance manual</p></div><div class="project-entry"><strong>EMC Korea</strong><p>Administrator’s manual for a network storage system</p></div></div></article>
+<article class="exp-card"><h3 class="exp-title">General &amp; Technical Translation (Korean–English)</h3><div class="project-entries"><div class="project-entry"><strong>LG Electronics</strong><p>User manual for a notebook computer</p></div><div class="project-entry"><strong>Ganghwa Island, South Korea</strong><p>Travel guidebook published by JoongAng Daily</p></div><div class="project-entry"><strong>Samsung Electronics</strong><p>Procurement system manual</p></div></div></article>
+<article class="exp-card"><h3 class="exp-title">Editing &amp; Linguistic Quality Assurance (English–Korean)</h3><div class="project-entries"><div class="project-entry"><strong>Burberry</strong><p>Sales training manual</p></div><div class="project-entry"><strong>Informatica</strong><p>Marketing materials and a white paper</p></div><div class="project-entry"><strong>Syngenta Inc.</strong><p>Internal code of conduct documents</p></div><div class="project-entry"><strong>HP Korea</strong><p>Internal staff training manual</p></div><div class="project-entry"><strong>Nike Store Korea</strong><p>Nike Store website content</p></div><div class="project-entry"><strong>De Beers</strong><p>Marketing brochure</p></div><div class="project-entry"><strong>Philips Lighting</strong><p>Website content</p></div><div class="project-entry"><strong>Saudi Aramco</strong><p>Website articles</p></div></div></article>
+<article class="exp-card"><h3 class="exp-title">Game Localization</h3><div class="project-entries"><div class="project-entry"><strong>Microsoft Xbox 360</strong><p>Hydrophobia localization (English–Korean)</p></div><div class="project-entry"><strong>AION</strong><p>Localization of the online game published by NC (Korean–English)</p></div><div class="project-entry"><strong>ArchLord</strong><p>Localization of the online game published by NHN Games (Korean–English)</p></div></div></article>
+<article class="exp-card"><h3 class="exp-title">Technical Writing in English</h3><div class="project-entries"><div class="project-entry"><strong>LG Electronics</strong><p>Web-based user manual for the LG Enlighten (VS700) smartphone (Tool: Arbortext Editor)</p></div><div class="project-entry"><strong>Samsung Electronics</strong><p>User manuals for multifunction printers (SCX-3200, CLX-3180, and CLP-3175 series) (Tool: FrameMaker 9.0/10.0)</p></div></div></article>
+<article class="exp-card"><h3 class="exp-title">Technical Writing in Korean</h3><div class="project-entries"><div class="project-entry"><strong>LG Electronics</strong><p>Web-based user manual for the PRADA 3.0 smartphone (Tool: Arbortext Editor)</p></div><div class="project-entry"><strong>LG Electronics</strong><p>Web-based user manual for the LG Optimus LTE smartphone (Tool: Arbortext Editor)</p></div></div></article></div></section>
 
-          <div class="exp-desc">
-            [Automobile] XML-based CMS Development for Automobile Tehcnical Information Delivery (Distribution)
-            <ul>
-              <li>Designing UX/UI wireframe for technical information delivery portal website (Writing functional
-                specification)</li>
-              <li>Designing CMS workflow process for technical information delivery portal website (Designing wireframe
-                &
-                Writing functional specification)</li>
-              <li>Designing XML-based document management process & CMS workflow process</li>
-            </ul>
-          </div>
+<section class="animate d5" id="teaching"><h2 class="section-label">Teaching &amp; Training Experience</h2><div class="exp-list"><article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="http://www.dongguk.edu" target="_blank" rel="noopener noreferrer">Dongguk University — Part-time Lecturer</a></h3><span class="exp-period">Mar 2020 – Jun 2023</span></div><p class="exp-desc">Seoul, South Korea</p><div class="exp-desc"><ul><li>Designed and delivered hands-on coursework in CAT tools, Neural Machine Translation (NMT) fundamentals, and Machine Translation Post-Editing (MTPE) workflows for undergraduates</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="http://www.shinhan.ac.kr" target="_blank" rel="noopener noreferrer">Shinhan University — Part-time Lecturer</a></h3><span class="exp-period">Fall 2013</span></div><p class="exp-desc">Gyeonggi-do, South Korea</p><div class="exp-desc"><ul><li>Led an undergraduate Computer-Assisted Translation (CAT) practicum, training students in applied translation methodologies and real-world workflows</li></ul></div></article>
+<article class="exp-card"><div class="exp-header"><h3 class="exp-title"><a class="inline-link" href="https://www.trados.com/training" target="_blank" rel="noopener noreferrer">Trados Studio Trainer</a></h3><span class="exp-period">Jan 2011 – Mar 2014</span></div><div class="exp-desc"><ul><li>Delivered hands-on user training programs for Trados Studio 2011 and 2014, guiding linguists and enterprise teams on TM, termbase, and QA workflow adoption</li></ul></div></article></div></section>
 
-          <div class="exp-desc">
-            [Automobile] XML-based CMS Development for Automobile Tehcnical Information Production (Operation Manual)
-            <ul>
-              <li>Migrating Adobe inDesign source data to xml fileset data</li>
-              <li>Developing document template for user manuals</li>
-              <li>Designing XML-based document writing & business task process</li>
-            </ul>
-          </div>
+<section class="animate d5" id="capabilities"><h2 class="section-label">Core Competencies</h2><div class="tags"><span class="tag">Translation &amp; Localization</span><span class="tag">Translation Revision</span><span class="tag">MT Post-Editing (MTPE)</span><span class="tag">Transcreation</span><span class="tag">Website &amp; Software Localization</span><span class="tag">SEO Localization</span><span class="tag">Terminology &amp; Termbase Management</span><span class="tag">Translation Memory (TM) Management</span><span class="tag">Transcription, Subtitling &amp; Timecoding</span><span class="tag">Linguistic Quality Assurance (LQA)</span><span class="tag">Technical &amp; Business Writing</span><span class="tag">Project Management</span><span class="tag">Copywriting</span><span class="tag">UX Research</span><span class="tag">XML/DITA Information Architecture</span><span class="tag">Structured Authoring</span><span class="tag">CMS Workflow Design</span></div></section>
 
+<section class="animate d5" id="specialization"><h2 class="section-label">Areas of Specialization</h2><div class="tags"><span class="tag">Mechanical Engineering</span><span class="tag">Electrical &amp; Electronic Engineering</span><span class="tag">Construction &amp; Civil Engineering</span><span class="tag">Information Technology</span><span class="tag">Advertising</span><span class="tag">Marketing</span><span class="tag">Legal Documents &amp; Contracts</span><span class="tag">Online &amp; Console Games</span><span class="tag">Aviation</span><span class="tag">Automation &amp; Robotics</span><span class="tag">Automotive</span><span class="tag">Economics</span><span class="tag">Business</span><span class="tag">Finance</span><span class="tag">Real Estate</span><span class="tag">Trade</span><span class="tag">Commerce</span><span class="tag">Telecommunications</span><span class="tag">Shipbuilding</span><span class="tag">Military &amp; Defense</span><span class="tag">Petroleum</span><span class="tag">Journalism</span><span class="tag">Computer Hardware &amp; Software</span><span class="tag">Operating Systems</span><span class="tag">Networks</span><span class="tag">Fashion</span></div></section>
 
-          <div class="exp-desc">
-            [Semiconductor] XML & MS Word-based Document Management System Development
-            <ul>
-              <li>Designing MS Word templates for technical documents</li>
-              <li>Designing UX/UI screen wireframe & writing functional specification</li>
-              <li>Managing XML & MS Word-based CMS server & Client development project</li>
-            </ul>
-          </div>
+<section class="animate d6" id="education"><h2 class="section-label">Education</h2><div class="exp-list"><article class="exp-card"><div class="exp-header"><h3 class="exp-title">Yeungnam University</h3><span class="exp-period">Feb 2006</span></div><p class="exp-desc">Gyeongsan-si, Gyeongsangbuk-do, South Korea</p><div class="exp-desc"><ul><li>Bachelor of Engineering in Architectural Engineering</li><li>Thesis: “Integration of a CAD/CAM System with IT in Construction Engineering”</li></ul></div></article></div></section>
 
-          <div class="exp-desc">
-            [Construction Machineries] XML-based Document Migration of Construction Equipment Technical Munuals
-            (Operation & Shop manuals)
-            <ul>
-              <li>Migrating unstructured source data to xml fileset data</li>
-              <li>Designing structured document template for user manuals</li>
-              <li>Designing XML-based technical document writing process</li>
-            </ul>
-          </div>
+<section class="animate d6" id="certifications"><h2 class="section-label">Certifications</h2><div class="exp-list"><article class="exp-card"><div class="cert-list"><p>SDL Trados Studio 2019 for Translators — Advanced</p><p>SDL Trados Studio 2019 for Project Managers</p><p>SDL MultiTerm 2019 for Translators and Project Managers</p><p>SDL Post Editing</p><p>memoQ 2021 — Level 1 Certified</p></div><p class="cert-link"><a class="inline-link" href="https://oos.sdl.com/asp/products/certified/index.asp?userid=976a5fdd-6071-4cd5-a32d-3740ca2bb8b1" target="_blank" rel="noopener noreferrer">SDL certification record</a></p></article></div></section>
 
-        </div>
+<section class="animate d6" id="tools"><h2 class="section-label">Tools &amp; Technologies</h2><div class="tool-group"><h3 class="exp-title">Localization &amp; CAT</h3><div class="tags"><span class="tag">Trados Studio</span><span class="tag">MultiTerm</span><span class="tag">memoQ</span><span class="tag">Passolo</span><span class="tag">XTM</span><span class="tag">Wordfast</span><span class="tag">Transit</span><span class="tag">Déjà Vu</span><span class="tag">WorldServer</span></div></div><div class="tool-group"><h3 class="exp-title">Authoring &amp; CMS</h3><div class="tags"><span class="tag">Adobe InDesign</span><span class="tag">Adobe FrameMaker</span><span class="tag">PTC Arbortext</span><span class="tag">Oxygen XML Editor</span><span class="tag">Alfresco CMS</span><span class="tag">XML/DITA Information Architecture</span><span class="tag">HTML/CSS</span></div></div><div class="tool-group"><h3 class="exp-title">Planning &amp; UX</h3><div class="tags"><span class="tag">Microsoft Visio</span><span class="tag">Microsoft Project</span><span class="tag">Figma</span><span class="tag">Balsamiq</span><span class="tag">UX Research</span></div></div></section>
 
-        <div class="exp-card">
-          <div class="exp-header">
-            <span class="exp-title">Localization Professional</span>
-            <span class="exp-period">APR 2014 — DEC 2019</span>
-          </div>
-          <div class="exp-desc">
-            Multi-language Localization Projects: SW, Website, YouTube video subtitle, Marketing copy (IT HW/SW,
-            Cosmetics, Game, Mobile apps, Mechanical Engineering)
-            <ul>
-              <li>Translating, Editing, Proof-reading</li>
-              <li>Transcreation</li>
-              <li>Software & Website Localization</li>
-              <li>Translation Quality Evaluation</li>
-              <li>Multi-language Localization Project Management</li>
-              <li>Vendor Management</li>
-              <li>Localization Process Improvement</li>
-              <li>Translation Memory & Terminology Management</li>
-              <li>SEO Keyword Research/Localization</li>
-              <li>Localization Engineering</li>
-              <li>Subtitle Translation</li>
-            </ul>
-          </div>
-
-        </div>
-
-        <div class="exp-card">
-          <div class="exp-header">
-            <span class="exp-title">Technical Writer</span>
-            <span class="exp-period">JUN 2020 — JAN 2013</span>
-          </div>
-
-          <div class="exp-desc">
-            [Mobile HW] Web-based Embedded Manual Development (DITA-based Single Sourcing)
-            <ul>
-              <li>Migrating unstructured source data to xml fileset data</li>
-              <li>Designing structured document template for user manuals</li>
-              <li>Designing XML-based technical document writing process</li>
-            </ul>
-          </div>
-
-          <div class="exp-desc">
-            [Insurance] Insurance Policy Contract Document, Content Reuse Strategies, Automated Publishing System
-            Development
-            <ul>
-              <li>Migrating unstructured source data to xml fileset data</li>
-              <li>Designing structured document template for insurance policy contract</li>
-              <li>Designing XML-based insurance policy contract document writing process</li>
-            </ul>
-          </div>
-
-          <div class="exp-desc">
-            [Computer HW] Service Manual: XML-based multi-channel Publishing System
-            <ul>
-              <li>Migrating unstructured source data to xml fileset data</li>
-              <li>Designing structured document template for user manuals</li>
-              <li>Designing XML-based technical document writing process</li>
-            </ul>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ── Capabilities ──────────────────────────────────────── -->
-    <section class="animate d5" id="capabilities">
-      <h2 class="section-label">Capabilities</h2>
-
-      <div class="tags">
-        <span class="tag">XML</span>
-        <span class="tag">DITA</span>
-        <span class="tag">HTML</span>
-        <span class="tag">CSS</span>
-        <span class="tag">Document Migration</span>
-        <span class="tag">CMS & CCMS</span>
-        <span class="tag">UX/UI Research</span>
-        <span class="tag">Document Management</span>
-        <span class="tag">Technical Writing</span>
-        <span class="tag">English-Korean Translation</span>
-        <span class="tag">Localization Engineering</span>
-        <span class="tag">Project Management</span>
-        <span class="tag">Lingustic QA</span>
-      </div>
-    </section>
-
-    <!-- ── Tools ─────────────────────────────────────────────── -->
-    <section class="animate d6" id="tools">
-      <h2 class="section-label">Tools &amp; Technologies</h2>
-
-      <div class="tags">
-
-        <span class="tag">Alfresco</span>
-        <span class="tag">Adobe Experience Manager</span>
-        <span class="tag">Oxygen XML Editor</span>
-        <span class="tag">Adobe FrameMaker</span>
-        <span class="tag">Adobe InDesign</span>
-        <span class="tag">Confluence</span>
-        <span class="tag">Jira</span>
-        <span class="tag">Github</span>
-        <span class="tag">Figma</span>
-        <span class="tag">MS Project</span>
-        <span class="tag">Trados</span>
-        <span class="tag">memoQ</span>
-      </div>
-    </section>
-
-    <!-- ── Languages ─────────────────────────────────────────── -->
-    <section class="animate d7" id="languages">
-      <h2 class="section-label">Languages</h2>
-
-      <div class="tags">
-        <span class="tag">Korean (Native)</span>
-        <span class="tag">English (Business Proficiency)</span>
-      </div>
-    </section>
+<section class="animate d7" id="languages"><h2 class="section-label">Languages</h2><div class="tags"><span class="tag">Korean — Native</span><span class="tag">English — Full professional proficiency</span></div></section>
 
     <!-- ── Footer ────────────────────────────────────────────── -->
     <footer class="footer animate d7">
-      <span class="footer-copy">Copyright 2026 Hhthoreau. All rights reserved.</span>
-      <span class="footer-updated">Updated April 2026</span>
+      <span class="footer-copy">Copyright 2027 Hhthoreau. All rights reserved.</span>
+      <span class="footer-updated">Updated January 2027</span>
     </footer>
 
   </div><!-- /page -->
