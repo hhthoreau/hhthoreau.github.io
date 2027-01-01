@@ -128,7 +128,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-size: clamp(1.92rem, 4.8vw, 3.2rem);
       font-weight: 700;
       letter-spacing: -0.03em;
       line-height: 1.1;
@@ -136,8 +136,10 @@
       margin-bottom: 0.5rem;
     }
 
+    .hero h1 span { display: block; }
+
     .hero-sub {
-      font-size: 1rem;
+      font-size: 2.5rem;
       font-weight: 500;
       color: var(--muted);
       letter-spacing: 0.04em;
@@ -417,7 +419,7 @@
       }
 
       .hero h1 {
-        font-size: 2.2rem;
+        font-size: clamp(1.45rem, 7.2vw, 1.76rem);
       }
 
       .skills-grid {
@@ -498,8 +500,8 @@
 
     <header class="hero">
 
-      <h1 class="animate d2">Hyun Kim 김현</h1>
-      <p class="hero-sub animate d2">Localization Specialist &amp; Technical Writer</p>
+      <h1 class="animate d2"><span>XML Architect</span><span>Technical Writer</span><span>Localization Specialist</span></h1>
+      <p class="hero-sub animate d2">김현</p>
       <h2 class="hero-tagline animate d2">Precision-driven translation, localization, and technical documentation with reliable turnaround</h2>
       <div class="hero-divider animate d3"></div>
 
